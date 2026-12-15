@@ -3,9 +3,9 @@ set -euo pipefail
 
 ROOT="$(cd "$(dirname "$0")" && pwd)"
 NAME="Mac新装"
-BIN="MacXinZhuang"
+BIN="FestiveMac"
 BUNDLE_ID="com.hugh.huaxia-seasons"
-VERSION="3.6.0"
+VERSION="3.6.1"
 BUILD_DIR="$ROOT/build"
 APP="$BUILD_DIR/$NAME.app"
 
@@ -48,7 +48,7 @@ cat > "$APP/Contents/Info.plist" <<PLIST
     <key>CFBundleExecutable</key><string>$BIN</string>
     <key>CFBundlePackageType</key><string>APPL</string>
     <key>CFBundleShortVersionString</key><string>$VERSION</string>
-    <key>CFBundleVersion</key><string>13</string>
+    <key>CFBundleVersion</key><string>14</string>
     <key>CFBundleIconFile</key><string>AppIcon</string>
     <key>LSMinimumSystemVersion</key><string>13.0</string>
     <key>LSUIElement</key><true/>

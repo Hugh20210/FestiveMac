@@ -63,7 +63,7 @@ cd FestiveMac
 ## 开发自检
 
 ```bash
-BIN=build/Mac新装.app/Contents/MacOS/MacXinZhuang
+BIN=build/Mac新装.app/Contents/MacOS/FestiveMac
 $BIN --snapshot 输出目录 [主题编号] [desk|burst|wonder|saver|panel|buddies|figure|wallpaper]   # 离屏渲染成 PNG
 $BIN --calendar 2027          # 列出 2027–2028 年自动换装的日程
 $BIN --scores                 # 打印全部原创曲的简谱

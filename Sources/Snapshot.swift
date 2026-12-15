@@ -2,7 +2,7 @@ import Cocoa
 import SpriteKit
 import Metal
 
-// MARK: - 离屏渲染自检：MacXinZhuang --snapshot <输出目录> [季节序号] [模式]
+// MARK: - 离屏渲染自检：FestiveMac --snapshot <输出目录> [季节序号] [模式]
 // 覆盖窗禁止截屏（sharingType = .none），所以用 SKRenderer 把场景按固定时间步推进并写成 PNG。
 
 @MainActor enum Snapshot {

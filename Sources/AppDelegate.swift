@@ -101,8 +101,8 @@ import SpriteKit
             try? fm.createDirectory(at: plist.deletingLastPathComponent(), withIntermediateDirectories: true)
             var exe = Bundle.main.executablePath ?? ""
             if exe.hasPrefix("/Volumes/") {
-                let sysAppExe = "/Applications/Mac新装.app/Contents/MacOS/MacXinZhuang"
-                let userAppExe = fm.homeDirectoryForCurrentUser.appendingPathComponent("Applications/Mac新装.app/Contents/MacOS/MacXinZhuang").path
+                let sysAppExe = "/Applications/Mac新装.app/Contents/MacOS/FestiveMac"
+                let userAppExe = fm.homeDirectoryForCurrentUser.appendingPathComponent("Applications/Mac新装.app/Contents/MacOS/FestiveMac").path
                 if fm.isExecutableFile(atPath: sysAppExe) { exe = sysAppExe }
                 else if fm.isExecutableFile(atPath: userAppExe) { exe = userAppExe }
             }
@@ -157,10 +157,11 @@ import SpriteKit
     }
 
     func applicationDidFinishLaunching(_ notification: Notification) {
-        // 改名迁移：开机自启的配置若还指向旧版「华夏四季.app」，改成当前程序路径
+        // 改名迁移：开机自启的配置若还指向旧版「华夏四季.app」或旧程序名 MacXinZhuang，改成当前程序路径
         if let exe = Bundle.main.executablePath, exe.hasPrefix("/Applications/"),
            let xml = try? String(contentsOf: loginPlistURL, encoding: .utf8), !xml.contains(xmlEscaped(exe)) {
             let fixed = xml.replacingOccurrences(of: "/Applications/华夏四季.app/Contents/MacOS/HuaxiaSeasons", with: xmlEscaped(exe))
+                           .replacingOccurrences(of: "/Applications/Mac新装.app/Contents/MacOS/MacXinZhuang", with: xmlEscaped(exe))
             try? fixed.write(to: loginPlistURL, atomically: true, encoding: .utf8)
         }
         guard let screen = NSScreen.screens.first else { return }

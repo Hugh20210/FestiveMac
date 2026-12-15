@@ -1,7 +1,7 @@
 import Foundation
 import AVFoundation
 
-// MARK: - 四季曲目合成：MacXinZhuang --render-music <输出目录>
+// MARK: - 四季曲目合成：FestiveMac --render-music <输出目录>
 // 全部由代码现场合成（拨弦 = Karplus-Strong，箫 = 正弦叠加，钟 = 非谐泛音，环境声 = 滤波噪声），不含任何采样。
 // 曲目三类：本项目手写的原创小曲；公有领域的传统 / 古典旋律；按季节调式程序作曲的原创曲。
 
