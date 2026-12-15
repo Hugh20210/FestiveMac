@@ -1,4 +1,4 @@
-# Mac新装
+# Mac新装 · FestiveMac
 
 **跟着中国传统节日给 Mac 换装的桌面特效。** 12 个节日主题按本地农历自动轮换：飘落的节日小物会堆在窗口和 Dock 上，Q 版伙伴在桌面上走动，节日飞行彩蛋、屏保、壁纸和配乐也一起换。
 
@@ -46,8 +46,8 @@
 需要 macOS 13 或更新版本，以及 Xcode Command Line Tools（`xcode-select --install`）。
 
 ```bash
-git clone https://github.com/Hugh20210/MacXinZhuang.git
-cd MacXinZhuang
+git clone https://github.com/Hugh20210/FestiveMac.git
+cd FestiveMac
 ./build.sh --install      # 编译并安装到 /Applications/Mac新装.app
 ```
 
